@@ -1,0 +1,105 @@
+{
+  "usuarios": 286,
+  "limpias": 5887340,
+  "brutas": 6516158,
+  "bytes_lotes": 48424107,
+  "archivos": 576,
+  "calidad": [
+    {
+      "regla": "comida / receta aun no publicada",
+      "n": 2225
+    },
+    {
+      "regla": "comida / receta sin clave",
+      "n": 19
+    },
+    {
+      "regla": "comida / valida",
+      "n": 5874
+    },
+    {
+      "regla": "lectura / valida",
+      "n": 6516158
+    },
+    {
+      "regla": "pulso faltante conservado",
+      "n": 135603
+    },
+    {
+      "regla": "pulso fuera de rango (antes de limpiar, lote valido)",
+      "n": 0
+    },
+    {
+      "regla": "reintentos descartados",
+      "n": 151907
+    },
+    {
+      "regla": "retraso mayor a 6 h, conservado",
+      "n": 747030
+    }
+  ],
+  "medias": {
+    "CSV": 20.1394138,
+    "Parquet": 1.2650476
+  },
+  "bytes": {
+    "CSV": 339770,
+    "Parquet": 94027
+  },
+  "escala": [
+    {
+      "factor": 1,
+      "a\u00f1os": 1,
+      "filas": 88825671852,
+      "TB_gzip": 0.6600981495717714
+    },
+    {
+      "factor": 1,
+      "a\u00f1os": 3,
+      "filas": 266477015557,
+      "TB_gzip": 1.980294448715314
+    },
+    {
+      "factor": 100,
+      "a\u00f1os": 1,
+      "filas": 8882567185219,
+      "TB_gzip": 66.00981495717713
+    },
+    {
+      "factor": 100,
+      "a\u00f1os": 3,
+      "filas": 26647701555657,
+      "TB_gzip": 198.02944487153138
+    }
+  ],
+  "densidad": 895.0045606567346,
+  "bpr": 7.431389324813794,
+  "hechos": 6578,
+  "comidas": 5874,
+  "q1": [
+    {
+      "dia": "2008-02-01",
+      "registros": "256.0",
+      "referencia": "258.14285714285717"
+    }
+  ],
+  "q3": [
+    {
+      "cobertura": "con lecturas",
+      "categoria": "Dessert",
+      "registros": 523
+    },
+    {
+      "cobertura": "con lecturas",
+      "categoria": "One Dish Meal",
+      "registros": 431
+    },
+    {
+      "cobertura": "con lecturas",
+      "categoria": "Lunch/Snacks",
+      "registros": 380
+    }
+  ],
+  "sha": "3549f2bf90ac089f4daab357522d0bcc072287507b997309756a8f8912b42daa",
+  "cohorte_dias_sin": 397
+}

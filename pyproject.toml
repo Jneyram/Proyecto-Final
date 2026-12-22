@@ -1,0 +1,5 @@
+[project]
+name = "inf3862-actividad-recetas"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["duckdb==1.4.3","pandas>=2.2,<3","scikit-learn>=1.5,<1.8","ipykernel>=6,<8","nbformat>=5.10,<6","nbclient>=0.10,<0.11"]

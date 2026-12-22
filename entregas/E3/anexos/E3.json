@@ -1,0 +1,43 @@
+{
+  "sha256_zip": "3549f2bf90ac089f4daab357522d0bcc072287507b997309756a8f8912b42daa",
+  "sha256_dataset": "69fb26ab763e150f14490aa3531d119e42478f77abfdb716da0fe7b91fe0da53",
+  "sha256_modelo": "19bdc158afeaaa5489a7ee09ad40bc46084f4ff9765888690d9f3e1908b46d4c",
+  "lock": "3acbe9340ed7d7039d675295ac70fd3e75c1cf258f1f314b4a96ddc473fa2cca",
+  "notebook_fuente": "a42e6b00f8683335931848e8573bb53c7a4480b365c36ad9330287b135182512",
+  "inicio_train": "2008-01-17",
+  "fin_train": "2008-01-26",
+  "inicio_test": "2008-01-27",
+  "fin_test": "2008-02-01",
+  "n_train": 2860,
+  "n_test": 1716,
+  "features": [
+    "comidas_ayer",
+    "porciones_ayer",
+    "pasos_ayer",
+    "lecturas_ayer",
+    "media_comidas_7d",
+    "lecturas_media_7d",
+    "pasos_media_7d",
+    "dias_reloj_7d"
+  ],
+  "metricas": [
+    {
+      "metodo": "media_global",
+      "MAE": 0.686679870246304,
+      "RMSE": 0.9070871767552002,
+      "MAE_total_dia": 6.5
+    },
+    {
+      "metodo": "media_usuario_7d",
+      "MAE": 0.7393439893439894,
+      "RMSE": 0.9322399931271402,
+      "MAE_total_dia": 12.261904761904768
+    },
+    {
+      "metodo": "poisson",
+      "MAE": 0.688082440416122,
+      "RMSE": 0.8784104775089501,
+      "MAE_total_dia": 8.687554528224013
+    }
+  ]
+}
