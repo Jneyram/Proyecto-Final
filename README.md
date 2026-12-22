@@ -33,6 +33,19 @@ Para estimar el total diario elegiría el promedio general porque tuvo el menor 
 [Resultados por día](entregas/E3/anexos/evaluacion_diaria.csv) · [Decisiones del proyecto](decisiones.md) · [Datos de entrada](datos/README.md)
 
 
+## Ejecución del proyecto
+
+Se utilizó Python 3.12, VS Code y uv
+
+1. Descargar el archivo datos_proyecto_INF3862.zip del Canvas.
+2. Guardar en la carpeta datos sin descomprimir.
+3. Abrir el terminal en la carpeta del proyecto
+4. Ejecutar uv sync --frozen para instalar las dependencias
+5. Ejecutar los siguientes comandos correspondientes a las entrega:
+- E2: uv run python ejecutar.py E2
+- E3: uv run python ejecutar.py E3
+
+
 
 .
 
