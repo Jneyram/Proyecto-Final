@@ -1,2 +1,14 @@
 # Datos de entrada
-Descarga de Canvas el ZIP original del proyecto y déjalo aquí con el nombre `datos_proyecto_INF3862.zip`, sin descomprimir. Su SHA-256 es `3549f2bf90ac089f4daab357522d0bcc072287507b997309756a8f8912b42daa`. El archivo contiene Food.com (recetas y reseñas, CC0) y telemetría sintética del curso. Los notebooks leen recetas, comidas, vínculos y 576 lotes horarios de recepción del 10 de enero al 2 de febrero de 2008. Se incluyen los usuarios vinculados al inicio del 10 de enero. El periodo analizado termina al iniciar el 2 de febrero UTC. El día extra de recepción permite auditar atrasos. Los identificadores, datos crudos y resultados individuales se mantienen en el entorno local.
+
+Para el desarrollo del proyecto utilicé los datos proporcionados
+por el profesor a través de Canvas.
+
+El archivo `datos_proyecto_INF3862.zip` debe guardarse en esta
+carpeta sin descomprimir.
+
+Trabajé con una muestra de 286 usuarios que tenían vinculado
+un reloj inteligente al inicio del 10 de enero de 2008.
+
+Consideré los registros de comidas y las mediciones de los relojes
+del 10 de enero al 1 de febrero de 2008. También incluí un día
+adicional para identificar los datos que llegaron con retraso.
